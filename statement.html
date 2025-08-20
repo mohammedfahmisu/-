@@ -1,0 +1,20 @@
+<!doctype html><html lang="ar" dir="rtl"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Statement</title><link rel="stylesheet" href="style.css"></head>
+<body data-page="statement">
+<div class="topbar"><div class="container"><div class="row">
+  <div class="brand">كشف حساب</div>
+  <div class="actions"><button id="themebtn" class="themebtn">فاتح/داكن</button><button id="langbtn" class="langbtn">EN</button><span id="userArea"></span><button class="googlebtn" onclick="connectGmail()">Gmail</button></div>
+</div></div></div>
+
+<div class="container">
+  <div class="card">
+    <div class="row">
+      <div class="col"><label>النوع</label><select id="as_type" class="input" onchange="renderStatementInit()"><option value="">اختر</option><option value="customer">عميل</option><option value="supplier">مورد</option></select></div>
+      <div class="col"><label>الطرف</label><select id="as_party" class="input" onchange="renderStatement()"></select></div>
+    </div>
+  </div>
+  <div id="as_area"></div>
+</div>
+<script src="script.js"></script>
+</body></html>

@@ -1,0 +1,31 @@
+<!doctype html><html lang="ar" dir="rtl"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Products</title><link rel="stylesheet" href="style.css"></head>
+<body data-page="products">
+<div class="topbar"><div class="container"><div class="row">
+  <div class="brand">المخزون</div>
+  <div class="actions"><button id="themebtn" class="themebtn">فاتح/داكن</button><button id="langbtn" class="langbtn">EN</button><span id="userArea"></span><button class="googlebtn" onclick="connectGmail()">Gmail</button></div>
+</div></div></div>
+
+<div class="container">
+  <div class="card"><h2>المخزون</h2>
+    <form onsubmit="addProduct(event)" class="row">
+      <input id="p_id" type="hidden">
+      <div class="col"><label>اسم الصنف</label><input id="p_name" class="input" required></div>
+      <div class="col"><label>الكود</label><input id="p_sku" class="input"></div>
+      <div class="col"><label>باركود</label><input id="p_barcode" class="input"></div>
+      <div class="col"><label>الكمية</label><input id="p_qty" class="input" type="number" value="0"></div>
+      <div class="col"><label>التكلفة</label><input id="p_cost" class="input" type="number" step="0.01" value="0"></div>
+      <div class="col"><label>السعر</label><input id="p_price" class="input" type="number" step="0.01" value="0"></div>
+      <div class="col"><label>صورة</label><img id="p_img" class="thumb" /><input type="file" accept="image/*" onchange="handleImgInput(this, by('p_img'))"></div>
+      <div class="col"><label>&nbsp;</label><button class="btn">حفظ</button></div>
+    </form>
+  </div>
+  <div class="card">
+    <table class="table"><thead><tr>
+      <th>#</th><th>الصنف</th><th>الكود</th><th>باركود</th><th>الكمية</th><th>التكلفة</th><th>السعر</th><th>إجراء</th>
+    </tr></thead><tbody id="productsBody"></tbody></table>
+  </div>
+</div>
+<script src="script.js"></script>
+</body></html>

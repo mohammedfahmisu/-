@@ -1,0 +1,28 @@
+<!doctype html><html lang="ar" dir="rtl"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Suppliers</title><link rel="stylesheet" href="style.css"></head>
+<body data-page="suppliers">
+<div class="topbar"><div class="container"><div class="row">
+  <div class="brand">الموردين</div>
+  <div class="actions"><button id="themebtn" class="themebtn">فاتح/داكن</button><button id="langbtn" class="langbtn">EN</button><span id="userArea"></span><button class="googlebtn" onclick="connectGmail()">Gmail</button></div>
+</div></div></div>
+
+<div class="container">
+  <div class="card"><h2>الموردين</h2>
+    <form onsubmit="addSupplier(event)" class="row">
+      <input id="s_id" type="hidden">
+      <div class="col"><label>الاسم</label><input id="s_name" class="input" required></div>
+      <div class="col"><label>الهاتف</label><input id="s_phone" class="input"></div>
+      <div class="col"><label>البريد</label><input id="s_email" class="input" type="email"></div>
+      <div class="col"><label>صورة</label><img id="s_img" class="thumb" /><input type="file" accept="image/*" onchange="handleImgInput(this, by('s_img'))"></div>
+      <div class="col"><label>&nbsp;</label><button class="btn">حفظ</button></div>
+    </form>
+  </div>
+  <div class="card">
+    <table class="table"><thead><tr>
+      <th>#</th><th>الاسم</th><th>الهاتف</th><th>البريد</th><th>كشف</th><th>إجراء</th>
+    </tr></thead><tbody id="suppliersBody"></tbody></table>
+  </div>
+</div>
+<script src="script.js"></script>
+</body></html>
